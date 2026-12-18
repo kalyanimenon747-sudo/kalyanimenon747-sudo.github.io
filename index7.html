@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalyani Menon | Engineering Student Portfolio</title>
+  <meta name="description" content="Portfolio of Kalyani Menon, engineering student at REVA University and aspiring software developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Kalyani Menon</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="links">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="links" id="links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#profiles">Coding Profiles</a>
+    <a href="#github">GitHub</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="role">Engineering Student at REVA University &middot; Aspiring Software Developer</p>
+        <h1>Hello, I'm Kalyani Menon</h1>
+        <p class="tagline">I enjoy turning ideas into working code, where technology, programming and creativity meet.</p>
+        <div class="btns">
+          <a href="#projects" class="btn primary">View My Work</a>
+          <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+      </div>
+      <div class="code-card" aria-hidden="true">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><code><span class="k">const</span> kalyani = {
+  <span class="p">university</span>: <span class="s">"REVA University"</span>,
+  <span class="p">role</span>: <span class="s">"Engineering Student"</span>,
+  <span class="p">goal</span>: <span class="s">"Software Developer"</span>,
+  <span class="p">learning</span>: <span class="k">true</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap narrow">
+      <h2>About Me</h2>
+      <p>I'm an engineering student at REVA University with a growing passion for programming and software development. I like understanding how things work, breaking problems into small steps and building solutions that people can use.</p>
+      <p>Technology keeps changing, and I enjoy that. I'm always looking for new skills to learn, new tools to try and new ways to combine logic with creativity. My goal is to grow into a software developer who writes clean, thoughtful code.</p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section tint" id="education">
+    <div class="wrap narrow">
+      <h2>Education</h2>
+      <div class="card edu">
+        <h3>REVA University</h3>
+        <p class="muted">Bachelor's degree in Engineering</p>
+        <dl>
+          <div><dt>Branch</dt><dd>[Your Branch]</dd></div>
+          <div><dt>Graduation year</dt><dd>[Your Graduation Year]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <h2>Technical Skills</h2>
+      <div class="grid skills">
+        <div class="card skill"><span class="ico">C</span><h3>C Programming</h3></div>
+        <div class="card skill"><span class="ico">C++</span><h3>C++</h3></div>
+        <div class="card skill"><span class="ico">&lt;/&gt;</span><h3>HTML</h3></div>
+        <div class="card skill"><span class="ico">{ }</span><h3>CSS</h3></div>
+        <div class="card skill"><span class="ico">JS</span><h3>JavaScript</h3></div>
+        <div class="card skill"><span class="ico">DB</span><h3>SQL</h3></div>
+        <div class="card skill"><span class="ico">&#9889;</span><h3>Problem Solving</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section tint" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="lead">Placeholders for my academic projects and programming assignments. Replace the text and links with your own.</p>
+      <div class="grid projects">
+        <article class="card project">
+          <h3>[Academic Project Title]</h3>
+          <p>[Short description of the project, the problem it solves and the technologies used.]</p>
+          <a class="link" href="https://github.com/USERNAME/project-one" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card project">
+          <h3>[Programming Assignment Title]</h3>
+          <p>[Short description of the assignment, what you built and what you learned.]</p>
+          <a class="link" href="https://github.com/USERNAME/project-two" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card project">
+          <h3>[Mini Project Title]</h3>
+          <p>[Short description of the project, your role and the tools you used.]</p>
+          <a class="link" href="https://github.com/USERNAME/project-three" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODING PROFILES -->
+  <section class="section" id="profiles">
+    <div class="wrap narrow center">
+      <h2>Coding Profiles</h2>
+      <p class="lead">I practise problem solving on these platforms.</p>
+      <div class="btns center-btns">
+        <a class="btn primary" href="https://www.hackerrank.com/USERNAME" target="_blank" rel="noopener">HackerRank</a>
+        <a class="btn primary" href="https://leetcode.com/USERNAME" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GITHUB PROJECTS -->
+  <section class="section tint" id="github">
+    <div class="wrap">
+      <h2>GitHub Projects</h2>
+      <div class="grid repos">
+        <article class="card repo">
+          <h3>hello-world</h3>
+          <p>My first repository, where my programming journey on GitHub begins.</p>
+          <a class="btn primary" href="https://github.com/USERNAME/hello-world" target="_blank" rel="noopener">Open repository</a>
+        </article>
+        <article class="card repo">
+          <h3>leetcode-solutions</h3>
+          <p>My solutions to LeetCode problems, written while practising problem solving.</p>
+          <a class="btn primary" href="https://github.com/USERNAME/leetcode-solutions" target="_blank" rel="noopener">Open repository</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap narrow center">
+      <h2>Contact</h2>
+      <p class="lead">Want to talk about projects, learning or opportunities? Get in touch.</p>
+      <div class="btns center-btns">
+        <a class="btn ghost" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Kalyani Menon &middot; REVA University</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
